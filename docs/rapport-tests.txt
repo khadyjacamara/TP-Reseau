@@ -1,0 +1,58 @@
+Mot de passe sudo de khadyja (demande une seule fois) :
+
+--- DHCP ---
+[OK   ] adresse 192.168.56.50 recue (reservation Kea)
+[OK   ] serveur DNS 192.168.56.10 distribue
+[OK   ] domaine glsi.lan distribue
+
+--- DNS ---
+[OK   ] srv.glsi.lan -> 192.168.56.10
+[OK   ] pc-win.glsi.lan -> 192.168.56.1
+[OK   ] cli-linux.glsi.lan -> 192.168.56.50
+[OK   ] fichiers.glsi.lan -> 192.168.56.10
+[OK   ] bureau.glsi.lan -> 192.168.56.10
+[OK   ] inverse 192.168.56.10 -> srv.glsi.lan
+[OK   ] inverse 192.168.56.1 -> pc-win.glsi.lan
+[OK   ] inverse 192.168.56.50 -> cli-linux.glsi.lan
+
+--- SSH ---
+[OK   ] connexion par cle vers srv
+[OK   ] mot de passe refuse (cle uniquement)
+
+--- Ports ---
+[OK   ] srv.glsi.lan:22 ouvert
+[OK   ] srv.glsi.lan:53 ouvert
+[OK   ] srv.glsi.lan:445 ouvert
+[OK   ] srv.glsi.lan:3389 ouvert
+[OK   ] srv.glsi.lan:6080 ouvert
+[OK   ] srv.glsi.lan:139 ferme
+[OK   ] srv.glsi.lan:5902 ferme
+[OK   ] pc-win.glsi.lan:445 ouvert
+
+--- Droits (generes depuis matrice-droits.yaml) ---
+[OK   ] bouki sur projets : ecriture
+[OK   ] bouki sur direction : refuse
+[OK   ] bouki : son dossier personnel en ecriture
+[OK   ] bouki : dossier de toto refuse
+[OK   ] bouki : dossier de dg refuse
+[OK   ] toto sur projets : ecriture
+[OK   ] toto sur direction : refuse
+[OK   ] toto : son dossier personnel en ecriture
+[OK   ] toto : dossier de bouki refuse
+[OK   ] toto : dossier de dg refuse
+[OK   ] dg sur projets : ecriture
+[OK   ] dg sur direction : ecriture
+[OK   ] dg : son dossier personnel en ecriture
+[OK   ] dg : dossier de bouki refuse
+[OK   ] dg : dossier de toto refuse
+
+--- Acces invite ---
+[OK   ] invite refuse sur projets
+[OK   ] invite refuse sur direction
+[OK   ] invite refuse sur homes
+
+--- Chiffrement ---
+[OK   ] projets : non chiffre
+[OK   ] direction : chiffre
+
+=== 41/41 tests reussis ===
