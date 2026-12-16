@@ -1,0 +1,15 @@
+[Unit]
+Description=Session VNC de distant (ecran :2, localhost uniquement)
+After=network.target
+
+[Service]
+Type=simple
+User=distant
+PAMName=login
+ExecStartPre=-/usr/bin/vncserver -kill :2
+ExecStart=/usr/bin/vncserver :2 -localhost yes -fg
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
